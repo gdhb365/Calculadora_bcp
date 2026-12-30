@@ -1,0 +1,16 @@
+node_modules/
+test-results/
+playwright-report/
+
+# Variables de entorno
+.env
+.env.*
+!.env.example
+
+# Credenciales y certificados
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+secrets.json
